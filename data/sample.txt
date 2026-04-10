@@ -1,0 +1,4 @@
+Artificial Intelligence (AI) is rapidly evolving and transforming industries.
+Machine learning is a subset of AI that focuses on learning from data.
+AI is used in healthcare, finance, and many other sectors.
+It helps automate tasks and improve efficiency.
